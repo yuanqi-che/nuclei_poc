@@ -15,7 +15,7 @@ info:
     shodan-query: http.favicon.hash:-440644339
     product: zywall_vpn50_firmware
     vendor: zyxel
-  tags: panel,xyxel,firewall
+  tags: panel,xyxel,firewall,discovery
 
 http:
   - method: GET
@@ -43,4 +43,4 @@ http:
         group: 1
         regex:
           - "<title>(.*)</title>"
-# digest: 4a0a0047304502201a4cf43a7030886a8d1940c42decf31e27812539403e5f194a3334dcfc1be5a6022100f87fa589f347d9fde1b856a90eecccf10bce058a28cf5d03ab6b22f6efc53ebc:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a004730450220717d2b1cf86bb116fdc22f1c1bb440ea47f3458f8677d231d78b3b10691fcb13022100e8d4fddd1b50cade22f18c2d3b95713d9e8b83c88ed447b2ae0a163d1f2c8a4c:922c64590222798bb761d5b6d8e72950

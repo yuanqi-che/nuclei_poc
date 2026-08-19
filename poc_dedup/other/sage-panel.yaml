@@ -18,7 +18,7 @@ info:
       - http.title:"sage x3"
     fofa-query: title="sage x3"
     google-query: intitle:"sage x3"
-  tags: panel,sage,login
+  tags: panel,sage,login,discovery
 
 http:
   - method: GET
@@ -37,4 +37,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4b0a00483046022100bd6120d25cc0725b9d03a8ee7110565a29b100d46f27caa75ad2fe89fb585e82022100c35ac4ad5c05563fe24d9d0cd175b607ab724a0d3e3396d7f4f8bf3463ccea3b:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a004830460221008f9a54c95bac17bc3cc22bfc115b611e91622a67487051191898f4e193300e3702210092fd5756f20087778913f44eb42defd2ed2ce4ec934fe253d94a4ccb79c1ade1:922c64590222798bb761d5b6d8e72950

@@ -10,10 +10,10 @@ info:
   classification:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H
     cvss-score: 10
-    cwe-id: CWE-77
+    cwe-id: CWE-77,CWE-434
   metadata:
     max-request: 2
-  tags: rce,fileupload,intrusive,cloud,chuangtian
+  tags: rce,fileupload,intrusive,cloud,chuangtian,vuln
 variables:
   string: "core-chuangtian-cloud-rce"
 
@@ -42,4 +42,4 @@ http:
         part: body_2
         words:
           - '{{md5(string)}}'
-# digest: 4b0a00483046022100847a24e09b558135796cc3f1f6e6c844a35e4225b87601f50c1f67de5f8d3bc3022100ff20c6a7936c073d63fe9b741fa551558dd8ce217e9210cbbe979bc5d81038a0:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100872c49d61adfd9f1ebf24347715981e64246ca687bffebbb6e35e2b115edb87e022100bc271e23c6a5b3e32f91f4d002d4d450948efcf34531725a281597ec7eeb55ab:922c64590222798bb761d5b6d8e72950

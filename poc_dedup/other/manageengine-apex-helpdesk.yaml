@@ -20,7 +20,7 @@ info:
       - app="zoho-流量管理"
       - title="apex it help desk"
     google-query: intitle:"apex it help desk"
-  tags: panel,zoho,manageengine,zohocorp
+  tags: panel,zoho,manageengine,zohocorp,discovery
 
 http:
   - method: GET
@@ -36,4 +36,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a004730450220425e09c7231b3419ab281e43aefa37ae9ef8a6644d29efa4c58ee538937f005702210091517134ebb2ed5f5b27a9342bcd54fa8cfefddce52b5afe1f8caaeb3156a950:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100a997433efab003529e6a2474afffbbcdf993d25731d4f469a971e794c85dd56e022100d99d052aee42d89ca869177c4cf0345ac2f71ba2533765fb46d0d2c82ef0bc4c:922c64590222798bb761d5b6d8e72950

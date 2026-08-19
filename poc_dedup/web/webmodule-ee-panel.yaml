@@ -14,7 +14,7 @@ info:
     max-request: 1
     shodan-query: title:"Webmodule"
     google-query: intitle:"Webmodule" inurl:"/webmodule-ee/login.seam" "Version"
-  tags: edb,panel,webmodule-ee,login
+  tags: edb,panel,webmodule-ee,login,discovery
 
 http:
   - method: GET
@@ -37,4 +37,4 @@ http:
         group: 1
         regex:
           - 'Version: ([0-9.]+)'
-# digest: 490a00463044022046fc8b13b678c0103c12a849f9bdf25c9c5a03493fa727f56f38cccfb12643ce02203ddd3d6a3b4e7c180dc742675213183d536f872f32c024a4606a575a46e0a3db:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502204cd093f1817cae95b60bdc408838f9f7c3f5b0a001892c447f439cc5d2d5bb4b022100ccca671214521b8368486616d63918b0d020fb0ff600fbd65b46b2a560cd2b13:922c64590222798bb761d5b6d8e72950

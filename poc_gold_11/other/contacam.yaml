@@ -13,7 +13,7 @@ info:
     cwe-id: CWE-200
   metadata:
     max-request: 1
-  tags: edb,iot
+  tags: edb,iot,discovery
 
 http:
   - method: GET
@@ -30,5 +30,4 @@ http:
       - type: status
         status:
           - 200
-
-# digest: 4b0a00483046022100a845856f06ced3422cf2214ac53dc53b4e94c62576f4717fe0660b0bda9e87ab022100a2c7161cf19c118d14adc54e21d60c8d6331b8072739af136bc99480ba631768:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502205df2e2c94e82cb1a9974d746bcbd2859e430b0ae31e37c785eb17cd3432384fb022100ca67edb8e081be2905119df44755999e1f8e30e031fe59fee89ea61f8a5b4671:922c64590222798bb761d5b6d8e72950

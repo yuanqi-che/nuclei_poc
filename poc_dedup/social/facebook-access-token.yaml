@@ -5,12 +5,14 @@ info:
   author: DhiyaneshDK
   severity: info
   reference:
-    - https://github.com/praetorian-inc/noseyparker/blob/main/data/default/rules/facebook.yml
+    - https://github.com/praetorian-inc/noseyparker/blob/main/crates/noseyparker/data/default/builtin/rules/facebook.yml
     - https://developers.facebook.com/docs/facebook-login/access-tokens/
+  classification:
+    cwe-id: CWE-522,CWE-540
   metadata:
     verified: true
     max-request: 1
-  tags: facebook,token,exposure
+  tags: facebook,token,exposure,vuln
 
 http:
   - method: GET
@@ -22,5 +24,4 @@ http:
         part: body
         regex:
           - '\b(EAACEdEose0cBA[a-zA-Z0-9]+)\b'
-
-# digest: 4b0a00483046022100acdcad9da92083e8e18b1d160c8db999eaa8b608032e3eb0dcc07ad8a537e10a022100afaa38b386900741a0328db1d443ce495af02a67bdb26fc1c82fc0c82aaa9084:922c64590222798bb761d5b6d8e72950
+# digest: 490a00463044022016efc2a32be35df7cae63870b82c1564c84d857b989fe636b8b26f314950f1b4022015425cec31bc8678ce8d53df112f89208424f180df5a9e125093fb28409586a7:922c64590222798bb761d5b6d8e72950

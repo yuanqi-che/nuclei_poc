@@ -11,9 +11,9 @@ info:
     cpe: cpe:2.3:a:apache:hadoop:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
-    product: hadoop
     vendor: apache
-  tags: panel,apache,hadoop
+    product: hadoop
+  tags: panel,apache,hadoop,discovery
 
 http:
   - method: GET
@@ -24,4 +24,4 @@ http:
       - type: word
         words:
           - '<div class="navbar-brand">Hadoop</div>'
-# digest: 4b0a00483046022100c5e85e861d4c1511ee8062d0830db4df0805d9cca3b6c73fc9e78166214fc171022100d0213f3f7b0e678257448691cb6e12a20beecc41e21d99fb494672d2458e6b14:922c64590222798bb761d5b6d8e72950
+# digest: 490a00463044022005eea38adc9d389750450adcca73de03ef30891333994c6c6e8d112b23d2b4ed022000dd96102865387c2cd824303db078a1b4a80cb0bc743b64a7565845f5c2f43f:922c64590222798bb761d5b6d8e72950

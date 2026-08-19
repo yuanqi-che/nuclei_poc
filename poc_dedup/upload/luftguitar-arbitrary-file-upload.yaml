@@ -9,7 +9,7 @@ info:
     - https://www.exploit-db.com/exploits/14991
   metadata:
     max-request: 1
-  tags: luftguitar,edb
+  tags: luftguitar,edb,vuln
 
 http:
   - method: GET
@@ -28,5 +28,4 @@ http:
       - type: status
         status:
           - 200
-
-# digest: 490a0046304402207418697a1264a13c3e5b0967b7520ddef1cd093cdceefb070dece39849c97eec02203347f0d3c171051aa3fb78c8b3e1100318951b20e8c0bc2293f329a4a3c1bfde:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022027443f88af5dd409c493ca140e701dada04a8e38871d2c6e0f6124fd205545ef022100f651a67fae322ef718c7336937a383409c50280c21ba8adde099dd3860a326c4:922c64590222798bb761d5b6d8e72950

@@ -7,7 +7,7 @@ info:
   description: Version of HP iLO
   metadata:
     max-request: 1
-  tags: tech,ilo
+  tags: tech,ilo,discovery
 
 http:
   - method: GET
@@ -37,5 +37,4 @@ http:
         group: 1
         regex:
           - "<FWRI>([0-9.]+)</FWRI>"
-
-# digest: 4a0a0047304502207ec581644d22a6774e2b9dda90cd8bffc5237a8bc343d1a78d5fab31c5376d5b0221008a4b99340d20124f4528428ba9fd4d056706ddd148ee701cd803d21dbb06afe9:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100b80ab89340aca4b30b1d5aa0122268cfb8145c56d5fe89008409958033dd36ad0221009b00d4448e80e11bdf7209fa1291d2eda211c26f9354469fad9019980ad3826e:922c64590222798bb761d5b6d8e72950

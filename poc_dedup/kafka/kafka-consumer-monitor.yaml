@@ -23,7 +23,7 @@ info:
     google-query:
       - intitle:"kafka center"
       - intitle:"kafka consumer offset monitor"
-  tags: panel,kafka,apache
+  tags: panel,kafka,apache,discovery
 
 http:
   - method: GET
@@ -36,4 +36,4 @@ http:
       - type: word
         words:
           - '<title>Kafka Consumer Offset Monitor</title>'
-# digest: 490a0046304402203343dc9dcfe76baa36dcb78fb48861eb6a26b1187e4b845511c2f1debc8aa42e0220271adfcce4521c67041a40e3a147d1b17fdd750505bda1eb682c69271b90a6d4:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100a8767dc3d51986496894e1e82627ece7edbe124a41b7a65767884797e709766502203ef0d97f10c36fa8c2ff2a13131481cd5e278d5956f7e1198f1b56d9d6d76668:922c64590222798bb761d5b6d8e72950

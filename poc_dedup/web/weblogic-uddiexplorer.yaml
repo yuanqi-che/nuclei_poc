@@ -21,7 +21,7 @@ info:
       - http.title:"oracle peoplesoft sign-in"
     fofa-query: title="oracle peoplesoft sign-in"
     google-query: intitle:"oracle peoplesoft sign-in"
-  tags: panel,oracle,weblogic,tenable
+  tags: panel,oracle,weblogic,tenable,discovery
 
 http:
   - method: GET
@@ -38,4 +38,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 490a004630440220076b0e53db83edd3601d1ac7a7d27f3d97c8e85b87646fd2fc4c3d57e6a316d80220533aedd48ae3aafcca7be5f84c225e2cccacecf19e21bc3900080b3fb7d69bc0:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100a2aa91192722c603d3f2a274d95acbf360c7fe8118bb343dd5f5d3990fce4ee5022100a1de598a0ee17fde912055ff27dc08aba07cf4b82db175195c37e0bb007ee5e7:922c64590222798bb761d5b6d8e72950

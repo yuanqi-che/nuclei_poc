@@ -12,10 +12,10 @@ info:
   classification:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H
     cvss-score: 10
-    cwe-id: CWE-77
+    cwe-id: CWE-78,CWE-94
   metadata:
     max-request: 2
-  tags: devops,hackerone,jenkins,rce
+  tags: devops,hackerone,jenkins,rce,vuln
 
 http:
   - method: GET
@@ -42,5 +42,4 @@ http:
       - type: status
         status:
           - 200
-
-# digest: 4a0a00473045022100bf2d6b71e4ac4fe0d919ab8a9137fc5eca7bae92a9eb5edbefbef7464a6e3c1b022055676ec073bff46adbc115d7a09bff8221dce793e0e7aa8b18d4b333d734d56f:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a004730450220393f9cdae9cabc567b9f77921e5ed7531e65dc4b5cb2e1a5f1fe6fbe7b9a3450022100e76e55079bae3ffec341d57c24ccfbd2a65d82277a311f801cf50d995d27ebb3:922c64590222798bb761d5b6d8e72950

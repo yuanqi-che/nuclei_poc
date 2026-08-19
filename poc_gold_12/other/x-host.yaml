@@ -1,15 +1,19 @@
-id: x-host
+id: x-host  
+
 info:
+  name: x-host  
   author: Kabilan S
-  name: x-host
   severity: low
+
 requests:
-- headers:
-    X-Host: evil.com
-  matchers:
-  - type: word
-    words:
-    - evil
-  method: GET
-  path:
-  - '{{BaseURL}}/'
+  - method: GET
+    # Example of sending some headers to the servers
+    headers:
+      
+      X-Host: "evil.com"
+    path:
+      - "{{BaseURL}}/"
+    matchers:
+      - type: word
+        words:
+          - "evil"

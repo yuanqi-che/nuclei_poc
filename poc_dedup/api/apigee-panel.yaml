@@ -9,10 +9,10 @@ info:
   reference:
     - https://cloud.google.com/apigee?hl=en
   metadata:
+    verified: true
     max-request: 1
     shodan-query: http.favicon.hash:"-839356603"
-    verified: true
-  tags: panel,apigee,login
+  tags: panel,apigee,login,discovery
 
 http:
   - method: GET
@@ -32,4 +32,4 @@ http:
         group: 1
         regex:
           - 'Version:?\s+([0-9.]+)'
-# digest: 4a0a00473045022024de85a2064b59024b17d948274dc76df5c6bd4686e677536a0d2fecf1a4caeb022100de0d18e50fc7b9dd92022639756256b0c98e3a3db454035d1565be64993edccd:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100e36595ace1708e2e95e81a689fad2c2317059c6d0289e8b759c119449020081d02205043e07812d6eef15051af3c84f70b80ddddb35be11a26cead5e252e8c14d842:922c64590222798bb761d5b6d8e72950

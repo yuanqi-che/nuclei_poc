@@ -14,7 +14,7 @@ info:
     google-query: inurl:"xweb500.cgi"
     product: dixell_xweb-500_firmware
     vendor: emerson
-  tags: panel,xweb500
+  tags: panel,xweb500,discovery
 
 http:
   - method: GET
@@ -31,4 +31,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4b0a00483046022100e017a3ee325dbffc0709aa1896de834218c8c28df896c45f29a3b0b1e99d1bd6022100c18204c395d39f0e213f29e9fb0df7ff76a1ea87ede298a560c901efe5cc857b:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022004af06982476101f342b461355c0c25e31adc46f4f23bc28d459b4aeb4da1b61022100cc606993f6bb0300cdf3db6664fbdbcd2778a1de5cead0be4fc53d554b7fe5fa:922c64590222798bb761d5b6d8e72950

@@ -8,7 +8,7 @@ info:
   metadata:
     max-request: 1
     shodan-query: http.title:"HUAWEI Home Gateway HG658d"
-  tags: iot,huawei
+  tags: iot,huawei,discovery
 
 http:
   - method: GET
@@ -24,4 +24,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a0047304502207687d65261f0adcb8917eb8c0a9c7e8607cb6fa8e869434fc7eed007d6f9890f022100c936284c8cc1fac5f4f3bedd7c53f0ddcf9156a099b9bc7ce177a61042e0ca01:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a004730450220595b4ba846f78cb70feba24a1e0f8de5aba63a14201bc6ed373f0cfe4d8db3c8022100e10ab64bdfb9fb9c6081d4b67f5a84207a7b5c55823a89ad3898124ba25fe858:922c64590222798bb761d5b6d8e72950

@@ -12,9 +12,9 @@ info:
     cpe: cpe:2.3:a:esri:arcgis_enterprise:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
-    product: arcgis_enterprise
     vendor: esri
-  tags: docs,arcgis,cms,panel,esri
+    product: arcgis_enterprise
+  tags: docs,arcgis,cms,panel,esri,discovery
 
 http:
   - method: GET
@@ -46,4 +46,4 @@ http:
         regex:
           - '(Released Version:</strong>[\n\t ]+(([0-9]+(.[0-9]+)?(.[0-9]+)?)([\n\t
             ]+\([A-Za-z]+[\t ]+20[0-9][0-9]\))?))'
-# digest: 4a0a004730450220281ad388414a5d110cfd5a7c7e9785b4aadcb95d806f94ecc6259d78b8b79a04022100b1a6fb2363b60f1e9b677cf1f4cf12abd8088cd5b53a6659d95408c585b82bac:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100fc3aa2607b52d6612c320a8229b3b7ff70f2176f32f763ca73cab106cb7aacbb022100b7dbffd8ce02a158715b416db9f2d1f9178aeeafdac80978f15b056b7800c417:922c64590222798bb761d5b6d8e72950

@@ -10,11 +10,11 @@ info:
   classification:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H
     cvss-score: 10
-    cwe-id: CWE-77
+    cwe-id: CWE-78
   metadata:
     max-request: 2
     fofa-query: body="/imc/javax.faces.resource/images/login_help.png.jsf?ln=primefaces-imc-new-webui"
-  tags: rce,h3c-imc
+  tags: rce,h3c-imc,vuln
 
 http:
   - raw:
@@ -43,5 +43,4 @@ http:
       - type: status
         status:
           - 200
-
-# digest: 4b0a00483046022100c00dfd9c0968687fa2510be29d9144f9a5ac728873a8cc3ca29c93c015459e55022100d66267fbd6eb24e0ad42deb0599b697935d08bcfa19407243922264477eccc61:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100f8ce26e3fe3e5fb6165c05af76346afa56888f49ed0ee97c88f0d0cab500c5fb022100c1881f72d2bb58a2c82acb10b3644a611e9d0a5838de630d8458eff1592fa238:922c64590222798bb761d5b6d8e72950

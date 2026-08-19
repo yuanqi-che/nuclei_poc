@@ -11,7 +11,7 @@ info:
     cwe-id: CWE-200
   metadata:
     max-request: 58
-  tags: waf,fuzz,fuzzing
+  tags: waf,fuzz,fuzzing,vuln
 
 http:
   - raw:
@@ -791,4 +791,4 @@ http:
           - '(?)content="CloudWAF"'
           - 'Server: CloudWAF'
           - 'Set-Cookie: HWWAFSESID='
-# digest: 4a0a00473045022052074bbaebb617582e525288a0885c8e7a14432d1106b60ddf981b25a34543e0022100c08f2ca129b0af405ce7c74785c4b517ade41f1a4b0e85715d79ed5c265271bc:922c64590222798bb761d5b6d8e72950
+# digest: 490a0046304402202981dcbffe187f5f5e9695375f20099a394328aa7113941953d58caa78b560850220054a4c6a797708d399cd2cc6a1ef85536513144d632e16d8d663141e359f0184:922c64590222798bb761d5b6d8e72950

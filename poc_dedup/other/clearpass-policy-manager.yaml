@@ -11,10 +11,14 @@ info:
     cpe: cpe:2.3:a:arubanetworks:clearpass_policy_manager:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
-    product: clearpass_policy_manager
-    shodan-query: http.title:"ClearPass Policy Manager"
     vendor: arubanetworks
-  tags: panel,aruba,arubanetworks
+    product: clearpass_policy_manager
+    shodan-query:
+      - http.title:"ClearPass Policy Manager"
+      - http.title:"clearpass policy manager"
+    fofa-query: title="clearpass policy manager"
+    google-query: intitle:"clearpass policy manager"
+  tags: panel,aruba,arubanetworks,discovery
 
 http:
   - method: GET
@@ -30,4 +34,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4b0a00483046022100b0c75b38ad6fa5df9e7c5a6361bcdbdf79035abd02dcc4670391bcdb29153917022100a622863e86c6dfa15d251a7e02eac8d4cff8649e185ea96576678b29796b3549:922c64590222798bb761d5b6d8e72950
+# digest: 490a00463044022064f185b042783cf2ae0b044b88cf3333e593d8b09d60fe0e4fe63f5f8d362942022001854d51c8e20957178040c92aa452636ce56c63d9c77f487505e9ef26e80a9b:922c64590222798bb761d5b6d8e72950

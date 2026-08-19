@@ -7,9 +7,11 @@ info:
   description: XMLRPC Pingback leads to SSRF.
   reference:
     - https://hackerone.com/reports/406387
+  classification:
+    cwe-id: CWE-918
   metadata:
     max-request: 1
-  tags: xmlrpc,hackerone,ssrf,generic
+  tags: xmlrpc,hackerone,ssrf,generic,vuln
 
 http:
   - raw:
@@ -33,4 +35,4 @@ http:
         part: interactsh_protocol
         words:
           - "http"
-# digest: 490a0046304402202fd552633b3c6f4c5532aba3b3d0025c267cf4c5704c8d692e441b7f7c5826a40220211a9632d337da7f877cf9cf0351b171370ded55566578ce211d9daee09ac6ed:922c64590222798bb761d5b6d8e72950
+# digest: 490a004630440220078c158831ae48f7483e90f2652096a665d9e57aef745a0643289032a0015d6a0220127422cad9d2cf0cf0aa443db46e13710bfdeea1f0ce8f0cd0798ab9502525e6:922c64590222798bb761d5b6d8e72950

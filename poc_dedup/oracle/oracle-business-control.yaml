@@ -21,7 +21,7 @@ info:
       - cpe:"cpe:2.3:a:oracle:commerce"
     fofa-query: title="oracle commerce"
     google-query: intitle:"oracle commerce"
-  tags: oracle,login,panel
+  tags: oracle,login,panel,discovery
 
 http:
   - method: GET
@@ -43,4 +43,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a00473045022052fe8f2af1130fe1263097f9f8d2b5d32722f35143d858a0cbd86f73225387bb022100e86a8c70ba0b53299d2edd65f72024d4bccad4600c1c5e6316828f594045112e:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100e68399e142bdcaf7e11dd25a06c276fc292ce6b9b4a8fab29b7dfe69c5e2cd660221009880844efcfe66dac74490ad8d614cab2a17eb27940eeb4823986eceb7cb5412:922c64590222798bb761d5b6d8e72950

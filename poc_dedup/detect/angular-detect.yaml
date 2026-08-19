@@ -15,7 +15,7 @@ info:
     vendor: angular
     product: angular
     shodan-query: html:"ng-version="
-  tags: tech,angular
+  tags: tech,angular,discovery
 
 http:
   - method: GET
@@ -34,4 +34,4 @@ http:
         group: 1
         regex:
           - 'ng-version="([0-9.]+)"'
-# digest: 4b0a00483046022100cd426f760fb75b499dd85b5866b17d64d65ec5b5f7c2484e9b514799efbfe795022100d28b67d55e5fdfc58957c046751f915d976ac027f02d5b98048f67f03c4f8cf3:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502205e27b596b3c7032d8c303650ecbcac643834e2b9a2f76c463311bccbafdb9686022100dafdfca95ac8d008568bf7520e65f2979872750760c8bd80b92dc9cdd097b220:922c64590222798bb761d5b6d8e72950

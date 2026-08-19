@@ -10,10 +10,13 @@ info:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H
     cvss-score: 10
     cwe-id: CWE-77
+    cpe: cpe:2.3:a:icewarp:icewarp:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
     shodan-query: title:"icewarp"
-  tags: icewarp,rce
+    product: icewarp
+    vendor: icewarp
+  tags: icewarp,rce,vuln
 
 http:
   - raw:
@@ -34,5 +37,4 @@ http:
       - type: status
         status:
           - 302
-
-# digest: 4a0a00473045022100d7e0ccb7baab80340065a2ef8a427069197d6192d9e4d73260bedc09294643ac022000cb252e078815b7b34dabf929dc19a0bc3803612f24e3a2795d49cce5880572:922c64590222798bb761d5b6d8e72950
+# digest: 490a0046304402204389603e3c152b577f8ad301f42c0d9dbb4d9ee972ba27647a5e79f52c1f5a3c02205bbccf5e82f1fa2bcff094fc78bcd39b8d222dee148b2436a160505683706318:922c64590222798bb761d5b6d8e72950

@@ -15,7 +15,7 @@ info:
       - icon_hash=-266008933
     product: content_server
     vendor: sap
-  tags: sap,webserver,tech,detect
+  tags: sap,webserver,tech,detect,discovery
 
 http:
   - method: GET
@@ -47,4 +47,4 @@ http:
         part: header
         kval:
           - "server"
-# digest: 4a0a00473045022100dcae9dbe7f0dec9581e10ae7a83c26fa48efb9af82bf831109eb07c2c1edb9af022004427cdbdc5cb0e5b7491543a35eb947adb9712ba3864d6c2c0e139b231355be:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502205e9567aa2ad828f49629f5f0f24a4fdf602ee98c93657083b50890f523c63378022100de40a9c8165c0ae4fafaf745e8e9be1177ec08ac84193b6a98c7e37354012e6f:922c64590222798bb761d5b6d8e72950

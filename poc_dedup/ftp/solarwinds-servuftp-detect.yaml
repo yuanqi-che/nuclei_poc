@@ -11,9 +11,10 @@ info:
     cpe: cpe:2.3:a:solarwinds:serv-u:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
-    product: serv-u
     vendor: solarwinds
-  tags: solarwinds,panel
+    product: serv-u
+    shodan-query: product:"rhinosoft serv-u httpd"
+  tags: solarwinds,panel,discovery
 
 http:
   - method: GET
@@ -36,4 +37,4 @@ http:
         part: header
         kval:
           - Server
-# digest: 4b0a00483046022100eacd520522e925bdb32df2c3b6903c72a4c2ae29a7255647205d12a11dad2b73022100f25daaab655d0d27730049cd494830ebaf203404685c79ab7cb40b59618eacae:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a004730450220505d403b900ec98c2a91b236cf215333fb02c0368f618b65bf575d8bb8e275220221009c24bf9afa103119b2c66aaae7b82ac50c28cb034eb9b35167fac8b211ca2d0c:922c64590222798bb761d5b6d8e72950

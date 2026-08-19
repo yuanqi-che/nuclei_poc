@@ -11,10 +11,14 @@ info:
     cpe: cpe:2.3:a:centreon:centreon_web:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
-    product: centreon_web
-    shodan-query: http.title:"Centreon"
     vendor: centreon
-  tags: panel,centreon,login
+    product: centreon_web
+    shodan-query:
+      - http.title:"Centreon"
+      - http.title:"centreon"
+    fofa-query: title="centreon"
+    google-query: intitle:"centreon"
+  tags: panel,centreon,login,discovery
 
 http:
   - method: GET
@@ -40,4 +44,4 @@ http:
         group: 1
         regex:
           - 'v. (.*)'
-# digest: 4a0a00473045022100e54e060d59c1e789e7ecc1e0f642623e61c78ffcee6d2efc7deb7f1ffa3ff4ce02200e6f5ab71a0032b17c4e3ddf4fa1ab0ac9971a90138b6b2f8dfd5c98f8acb732:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100c0368e3fc1e50c2296dc7ebf32fb03f633c314a12ae0cbb6154ce61e966e42a4022100a8b2594573f012968c8dae2b9dc0933398ca0f5a4cbb4edbf3532a4cda9b6254:922c64590222798bb761d5b6d8e72950

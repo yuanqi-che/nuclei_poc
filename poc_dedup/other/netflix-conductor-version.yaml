@@ -15,7 +15,7 @@ info:
     vendor: netflix
     product: conductor
     shodan-query: http.title:"Conductor UI", http.title:"Workflow UI"
-  tags: miscellaneous,tech,netflix,conductor,api,misc
+  tags: miscellaneous,tech,netflix,conductor,api,misc,discovery
 
 http:
   - method: GET
@@ -48,4 +48,4 @@ http:
         regex:
           - 'conductor\-server\-([0-9.]+)\-'
           - '"version":"([0-9.]+)\-'
-# digest: 4a0a0047304502207f39e04284cd7c4cc217455f7eb07d5dd488e9ea48a25e018bbc0c0e2bd246c6022100cbc8294be2696f71a7efbff2f7eb5e6073791937ff06cf1d132dbe531a30d39c:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100dd14155315f8d748401aaf5e0b1080050ba7745d0a1664b162a0536983a5881e02210093e0c84355a610fae64ce49f17f46f36293ea7fb64b08687bafddcb1a8cabf12:922c64590222798bb761d5b6d8e72950

@@ -10,7 +10,7 @@ info:
     verified: true
     max-request: 1
     shodan-query: http.favicon.hash:824580113
-  tags: exposure,login,tup,openframe,panel
+  tags: exposure,login,tup,openframe,panel,discovery
 
 http:
   - method: GET
@@ -32,4 +32,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 490a00463044022058664f7091c7aa660e4f7a7a27f06853a61f5275f2edb5264ad1b4558ee1fa5b02200daf7996a89c216e6de1c3bf2029344f3b05b15fd659f767e5c34c063af49660:922c64590222798bb761d5b6d8e72950
+# digest: 490a004630440220436eb70130f55a408aa0ca2643b6f8bce1f5e21b8e18fbe51c1e84b7d7c8146202201e72b995ca28335eaafb24e162e58a7037595f6678355d8f1d6543ae5f8d592c:922c64590222798bb761d5b6d8e72950

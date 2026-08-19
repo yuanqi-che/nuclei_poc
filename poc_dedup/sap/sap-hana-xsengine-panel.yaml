@@ -10,7 +10,7 @@ info:
     cwe-id: CWE-200
   metadata:
     max-request: 1
-  tags: panel,sap
+  tags: panel,sap,discovery
 
 http:
   - method: GET
@@ -23,4 +23,4 @@ http:
         words:
           - "/sap/hana/xs/formLogin/images/sap.png"
         part: body
-# digest: 490a00463044022070e0db225907263db8233f4f9a5efb45041033e6cea3ecf858a58ad7c549729d022046c4dbc533ac0f617586a11b0c01bb39aee729957a926bde0c995fc4fadf0818:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100ad5039ca3f9b575a1e0617227ea09eb47aa43e07a624b97e77170e04f1179b0a022100952f0ca82b43db67fd5f4884d095bb3881d458eb83667041d1e1f1299d9539da:922c64590222798bb761d5b6d8e72950

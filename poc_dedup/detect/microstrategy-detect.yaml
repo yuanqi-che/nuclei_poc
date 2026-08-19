@@ -7,7 +7,7 @@ info:
   description: Detect if MicroStrategy instances exist in your URLS
   metadata:
     max-request: 16
-  tags: microstrategy,panel,tech
+  tags: microstrategy,panel,tech,discovery
 
 http:
   - method: GET
@@ -54,5 +54,4 @@ http:
         group: 1
         regex:
           - 'WELCOME. MicroStrategy ([0-9]+)'
-
-# digest: 4b0a00483046022100bfea2298db5ce833db3230dd2b2c0a0287cc5b720cebd118c25578a1b658f6680221009da1b968a466fac0fe362e98d24738b89178daea8fde2789f0881b3f33d81717:922c64590222798bb761d5b6d8e72950
+# digest: 490a0046304402205f3ea2e2167bf1889e539e2e5002abd6ac0208a82bb62df1446cdd23ccee645d02203879f9c35daff0f8f10c0e33631d00e8ff40c1f24a7ea1ece7e7118fe4d5f814:922c64590222798bb761d5b6d8e72950

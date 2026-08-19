@@ -12,7 +12,7 @@ info:
     verified: true
     max-request: 3
     shodan-query: http.html:"IPdiva"
-  tags: panel,ipdiva,mediation
+  tags: panel,ipdiva,mediation,discovery
 
 http:
   - method: GET
@@ -36,4 +36,4 @@ http:
         part: body
         words:
           - "IPdiva Secure"
-# digest: 4b0a004830460221009f887060ad8cef06c36d693bd739799273a16b905510d59d338dee5a840240340221009d31f9fa991ccd90cb9d315874c57c49cbb9be9ef5e3f3b7817379ed4722c21d:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100c7cd15d07b047ed47c9d3aed788814472257256b95ea2c55af02cb627a5ab274022060974c007db4cdce3cdac27992368fa68bfa449f1bc7cc68f77cffe90c3a24c1:922c64590222798bb761d5b6d8e72950

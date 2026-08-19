@@ -7,7 +7,7 @@ info:
   description: This template checks exposure of bash scripts.
   metadata:
     max-request: 27
-  tags: bash,exposure,files
+  tags: bash,exposure,files,vuln
 
 http:
   - method: GET
@@ -63,4 +63,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a00473045022000e537557952bfc5afb65259350ca730c54449042571269e1fef45cf04899aec022100b7be07fd7ee81139a198e53592a3766b8c55a4220813a298139b70990778bdce:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502206a3202db60253bd4e0599e1d8ceecda2a52ba3074c3489757e7c64a4561d6b26022100d0b6003a9c369b5e20070d6f183181b4c1413ccc304a606e409b9b1024c7dbee:922c64590222798bb761d5b6d8e72950

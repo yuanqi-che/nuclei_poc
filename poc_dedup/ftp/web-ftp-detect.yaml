@@ -4,10 +4,11 @@ info:
   name: Web FTP Detection
   author: pussycat0x
   severity: info
-  reference: https://www.exploit-db.com/ghdb/7013
+  reference:
+    - https://www.exploit-db.com/ghdb/7013
   metadata:
     max-request: 1
-  tags: webftp,tech,ftp
+  tags: webftp,tech,ftp,discovery
 
 http:
   - method: GET
@@ -24,5 +25,4 @@ http:
       - type: status
         status:
           - 200
-
-# digest: 4a0a00473045022100efcee6e66d7053086c4b8f4e4c3b35dfa35be3f7e41e8afdd72b0e66aabb7273022027d04d5e11387148b9587035d7b31e3483d7a6f8e447785a2eece21ef1314738:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a004830460221009f03f830d61843179f3ea8fa0670d1eaa3e949b9cfff00bd0939a2180a6ecc5a022100ee49a953128bd2ec4585fb5004891bdc42929a39830532d69894c1090981c58b:922c64590222798bb761d5b6d8e72950

@@ -10,7 +10,7 @@ info:
     cwe-id: CWE-200
   metadata:
     max-request: 1
-  tags: panel,printer,ecosys,iot
+  tags: panel,printer,ecosys,iot,discovery
 
 http:
   - method: GET
@@ -27,4 +27,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4b0a004830460221009bc8deb729e5b6b909c30e7281c9f22561c3bba93ff28faf4c6ca2988b912395022100ddc606470c683be1c8ffef5f6b1c7af1628655cbc0a6867a1e12392fe7c5e524:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a004730450220646bee8b07dd7125d01f62c23ac9e83c796de912e582c9ba6b141d67b9527d840221009b2f5c9c5c279ae2d2dd908ad6d443b17cbfd8c26ea9dea5dba463409e80950a:922c64590222798bb761d5b6d8e72950

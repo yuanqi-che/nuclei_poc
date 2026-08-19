@@ -18,7 +18,7 @@ info:
       - http.title:"thinfinity virtualui"
     fofa-query: title="thinfinity virtualui"
     google-query: intitle:"thinfinity virtualui"
-  tags: panel,thinfinity,virtualui,cybelesoft
+  tags: panel,thinfinity,virtualui,cybelesoft,discovery
 
 http:
   - method: GET
@@ -35,4 +35,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a0047304502204549d7885866535c44c61f5ac812b56904209b4dc06011158503ba8b534d0ee6022100e7f46a90cc53ce115ceefcfcfa5524fbed6249529805a6d4042ce3e669cf393e:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100f366a8ef5d954cc67e17446ce67d4f4eefd13f01a56ba9191f1fdcc432c0ebee02202ce2f26d97f9d1df84b4fcdd3c00399d06e2ac69c2f08e6cef4192080e95409e:922c64590222798bb761d5b6d8e72950

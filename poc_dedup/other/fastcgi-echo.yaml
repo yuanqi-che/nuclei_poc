@@ -18,7 +18,7 @@ info:
     vendor: fastcgi
     product: fcgi
     google-query: inurl:fcgi-bin/echo
-  tags: exposure,logs,oracle,fastcgi,edb
+  tags: exposure,logs,oracle,fastcgi,edb,vuln
 
 http:
   - method: GET
@@ -40,4 +40,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 490a0046304402207b60fb10412c865d61465bc6659690f12e58e0a7ac6c6a0a58934fbd6e3fcee802207aa333651ffff25c07aefe6f82d20a1d02fdf1b1779b69cc6d9c89293b732260:922c64590222798bb761d5b6d8e72950
+# digest: 490a004630440220521cdd11d28a6e61208c03a551c05222abe0f1bd56103bb54018cf4eeb92504b0220773d5f33969c2d6a0ad1891490ee29bee18cc4fc1d9a314cb90e7ff4c2b7661b:922c64590222798bb761d5b6d8e72950

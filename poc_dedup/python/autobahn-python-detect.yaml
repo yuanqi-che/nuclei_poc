@@ -11,7 +11,7 @@ info:
     vendor: crossbar
     product: autobahn
     shodan-query: "AutobahnPython"
-  tags: tech,webserver
+  tags: tech,webserver,discovery
 
 http:
   - method: GET
@@ -33,4 +33,4 @@ http:
         part: body
         regex:
           - 'AutobahnPython([ 0-9.]+)'
-# digest: 490a0046304402206ba1e08dfdc067916899a45d96f095912687beae380397928c61b217efb7fdd902206917a007b777b19d332180e75d9029aa11460ccad76abfb98ea808f174da6f03:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a004830460221008c10cd089be323b7d27f103276a58ab889fa9be06a0b2e239c134ccdf4fb9437022100c21a41906703400a0198c7f23f17608b8a7ac8f490bae838a1472dbcb6b8d868:922c64590222798bb761d5b6d8e72950

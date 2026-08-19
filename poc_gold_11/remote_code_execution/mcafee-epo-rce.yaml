@@ -10,7 +10,7 @@ info:
     - https://swarm.ptsecurity.com/vulnerabilities-in-mcafee-epolicy-orchestrator/
   metadata:
     max-request: 1
-  tags: mcafee,rce
+  tags: mcafee,rce,vuln
 
 http:
   - method: GET
@@ -32,4 +32,4 @@ http:
         regex:
           - "Volume (in drive [A-Z]|Serial Number) is"
         part: body
-# digest: 4b0a00483046022100b2803bf3e2af2d31330e8aea3dc1c0e1d81017090aaaec3c762903720b17597a022100ee07d286019b44c10df226e675426d89a3334cd5906ddf91b6fa9f6a6ad1a8fc:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a00483046022100ad64b0c444d65a9871a9a73452e78d3af66468e81b6f97d3374ebaa188009b870221009c05008d0b153a286754db85639e1cfc71f03531d323c927da6810a0e26afb59:922c64590222798bb761d5b6d8e72950

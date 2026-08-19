@@ -13,7 +13,7 @@ info:
     max-request: 1
     vendor: labtech_software
     product: labtech
-  tags: panel,labtech,labtech_software
+  tags: panel,labtech,labtech_software,discovery
 
 http:
   - method: GET
@@ -39,4 +39,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a00473045022100e70d7bb9a09833ae81bfcaf2f6c55161fc04b3b86a288cbef5d3f8cffa79a3e7022043f2c6fd45aa5fe9b7cfc2585df9cd711a85ade57160ac47200f427532cbd93c:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502204b5f8059433f1e2d759a3dd7b288c037c011ac92b36f678cce6df01919c25106022100957934c513601c16510ac3d499107b57c31486783e060d0014f01f1504ce1ad5:922c64590222798bb761d5b6d8e72950

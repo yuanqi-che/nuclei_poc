@@ -9,7 +9,7 @@ info:
   metadata:
     max-request: 1
     shodan-query: http.component:"Adobe Experience Manager"
-  tags: aem,misconfig
+  tags: aem,misconfig,vuln
 
 http:
   - method: GET
@@ -25,5 +25,4 @@ http:
       - type: word
         words:
           - 'CQ Feed'
-
-# digest: 490a0046304402200099c78204d8d6fdb713afa017d4056a106160b6ff74ef762336ab653f3b7abb02206701704a4ea33453f4cf2e4f4f09fec4b64fd650d2adba38fca4d66b82419c4a:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502207af7b87d793a52169e769e7d9bc138d3cf27f84683a3466ee62c59ec52ea0b210221009404c46f0463068f216ace3851a6a87085e3917eeead04b53587db1dc687f868:922c64590222798bb761d5b6d8e72950

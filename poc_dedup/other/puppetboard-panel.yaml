@@ -5,7 +5,8 @@ info:
   author: c-sh0,daffainfo
   severity: info
   description: Puppetboard panel was detected.
-  reference: https://github.com/voxpupuli/puppetboard
+  reference:
+    - https://github.com/voxpupuli/puppetboard
   classification:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N
     cwe-id: CWE-200
@@ -13,7 +14,7 @@ info:
     verified: true
     max-request: 1
     shodan-query: http.title:"Puppetboard"
-  tags: panel,puppet,exposure
+  tags: panel,puppet,exposure,discovery
 
 http:
   - method: GET
@@ -42,4 +43,4 @@ http:
         group: 1
         regex:
           - '<a href="https://github.com/voxpupuli/puppetboard" target="_blank">([0-9.]+)</a></div>'
-# digest: 4b0a00483046022100b8149c5826f6b53321908061fd3667ae0627bba10a6aff14c006c5c9add84c1d022100b6ca8619ea7c487c257b19a25dab499ae88d2454fc89c3054127c036a07f0791:922c64590222798bb761d5b6d8e72950
+# digest: 490a00463044022010042b9f2a845fde9d9ab8a8c1e09c862e76b2680e592d58369622ea6739c83902205050eee801b0fdb58342185694f00b8513e34c4f6a00b8abe741ee3c3c8ef532:922c64590222798bb761d5b6d8e72950

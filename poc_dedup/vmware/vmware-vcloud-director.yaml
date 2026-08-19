@@ -19,7 +19,7 @@ info:
       - http.title:"vmware vcloud director"
     fofa-query: title="vmware vcloud director"
     google-query: intitle:"vmware vcloud director"
-  tags: panel,vmware,vcloud
+  tags: panel,vmware,vcloud,discovery
 
 http:
   - method: GET
@@ -36,4 +36,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4b0a00483046022100c99bd6b2f776614263a752298ca8a9e1293464a7f65f4c0beceee73074bbbe09022100f2dce8301fe2d8968d2a7110a6590d5ea122b41077e2368d16f58a6174e5e30d:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100fa6ace4b93d48645f1e7a5f0897a586e0dc108a056fd903dd76817f2693c370e022030cd9ed0f8ba36c5006249a9310e80c7c36263faf5f7492b3a82e2667a06336d:922c64590222798bb761d5b6d8e72950

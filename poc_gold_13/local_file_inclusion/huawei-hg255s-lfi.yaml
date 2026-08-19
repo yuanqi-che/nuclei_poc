@@ -11,14 +11,14 @@ info:
   classification:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
     cvss-score: 7.5
-    cwe-id: CWE-22
+    cwe-id: CWE-23
     cpe: cpe:2.3:h:huawei:hg255s:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
     shodan-query: http.html:"HG532e"
     product: hg255s
     vendor: huawei
-  tags: huawei,lfi,router
+  tags: huawei,lfi,router,vuln
 
 http:
   - method: GET
@@ -34,4 +34,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4b0a00483046022100d9ead583ca177a43ca16d46e8510d4802d2359ef66f540d0a0ad36a186ca274b022100c89da1e61f063070e17d81353266a81ab1ab588d8f8d88aceb43062446b01c94:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022015138aee9234088fc2e5f4d97fad17bdbd350a422543b688984563a775763a8f0221008df879931488637cbc8e9ec7c80762565de942638fa33c1346050126bb4c19a5:922c64590222798bb761d5b6d8e72950

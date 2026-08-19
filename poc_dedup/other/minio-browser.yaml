@@ -25,7 +25,7 @@ info:
     google-query:
       - intitle:"minio browser"
       - intitle:"minio console"
-  tags: panel,minio
+  tags: panel,minio,discovery
 
 http:
   - method: GET
@@ -41,4 +41,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a00473045022100a52604ab9d2fdff75bb92e9db0e866736d487846851e80114f8f6e9346cdea61022040f83c2cb87311d2a5aa4a43548c910424631ce659a4100de8bb2e2047ddeb83:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502203adae623a6c7bdafcf1261e78c6d52c02ed2b3383c7dd529deb60376815669de022100c9c90c925805d6b05e1d9b487adab1da55d84517b87552b221ddcfcb6394c038:922c64590222798bb761d5b6d8e72950

@@ -4,9 +4,11 @@ info:
   name: Jolokia Detection
   author: mavericknerd,dwisiswant0
   severity: info
-  tags: tech,jolokia
+  metadata:
+    max-request: 1
+  tags: tech,jolokia,discovery
 
-requests:
+http:
   - method: GET
     path:
       - '{{BaseURL}}/jolokia/version'
@@ -30,3 +32,4 @@ requests:
       - type: json
         json:
           - '.value.agent'
+# digest: 490a004630440220370885847c1724e47a1c1c98e037e83a967e332a6d55e9db09b6ffc41c21b49d02205cca292c4e4c0e041bb0a638ddff5f1707b360c2faa98e3e76a30faa7bceebcf:922c64590222798bb761d5b6d8e72950

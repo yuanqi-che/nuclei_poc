@@ -12,7 +12,7 @@ info:
     verified: true
     max-request: 1
     shodan-query: http.title:"Davantis"
-  tags: panel,davantis
+  tags: panel,davantis,discovery
 
 http:
   - method: GET
@@ -28,4 +28,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a00473045022053853afb1fa9d70559f6b89e920efa79c1375023a9e222d172f6d2dd44782f28022100f0ae424cd16c1f1879de99d506e19cc24805ac4011cf592219da2f0a201b1552:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022007d4683dbca6ec37ce091d8af4f267913a995dd8b511834af55be563bdf59d8902210085ccc714f2665f339f55f5642a8de4a5af216d5face8c9cd340f162b1928267f:922c64590222798bb761d5b6d8e72950

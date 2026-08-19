@@ -11,10 +11,18 @@ info:
     cpe: cpe:2.3:a:sugarcrm:sugarcrm:*:*:*:*:*:*:*:*
   metadata:
     max-request: 2
-    product: sugarcrm
-    shodan-query: http.title:sugarcrm
     vendor: sugarcrm
-  tags: sugarcrm,panel
+    product: sugarcrm
+    shodan-query:
+      - http.title:sugarcrm
+      - http.html:"sugarcrm inc. all rights reserved"
+    google-query:
+      - intitle:sugarcrm
+      - intext:"sugarcrm inc. all rights reserved"
+    fofa-query:
+      - title=sugarcrm
+      - body="sugarcrm inc. all rights reserved"
+  tags: sugarcrm,panel,discovery
 
 http:
   - method: GET
@@ -34,4 +42,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 490a0046304402202f97228a855821ba55863bfa3c66f72d6274682fe32e329271a6de5ca678c7df022006a459e56b92df0656f126b01fcede1403c0d6dcd7ca5ce770ab43e75396aab5:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502201ce3d8f62f6f1a94aeaa221bbf7fa39b670427ea2035cacf6700c1ad35db7bd00221009591e1b9db34124a0e5f1d9e8b577f8cead7909b06988e6b20b92d8e993bd53b:922c64590222798bb761d5b6d8e72950

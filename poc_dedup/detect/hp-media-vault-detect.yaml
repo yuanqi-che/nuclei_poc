@@ -7,7 +7,7 @@ info:
   metadata:
     max-request: 1
     fofa-query: 'app="HP-Media-Vault-Media-Server"'
-  tags: tech,hp
+  tags: tech,hp,discovery
 
 http:
   - method: GET
@@ -24,5 +24,4 @@ http:
       - type: status
         status:
           - 200
-
-# digest: 4a0a00473045022100fc9ab211e2499388116132705cfcffb8c9cfab003d04c3523da6125eeb044ea8022061c2df032c726f6c0795e3125ec64a59c909ce9cab03fe302668dc699ed512bc:922c64590222798bb761d5b6d8e72950
+# digest: 490a00463044022074e7d0b878d9a8f6a1991e3eb598d74e22742b58e5d92300391ae168ef1d5730022010d2a57287ab122a0716ee7ccd71474e152b56b26ec45907ec253094bde07a40:922c64590222798bb761d5b6d8e72950

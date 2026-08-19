@@ -12,10 +12,14 @@ info:
     cpe: cpe:2.3:a:aviatrix:controller:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
-    product: controller
-    shodan-query: http.title:"Aviatrix Cloud Controller"
     vendor: aviatrix
-  tags: panel,aviatrix
+    product: controller
+    shodan-query:
+      - http.title:"Aviatrix Cloud Controller"
+      - http.title:"aviatrix cloud controller"
+    fofa-query: title="aviatrix cloud controller"
+    google-query: intitle:"aviatrix cloud controller"
+  tags: panel,aviatrix,discovery
 
 http:
   - method: GET
@@ -34,4 +38,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 490a0046304402207fe85a753a31b3a6089a43a85527b34f42000af5a8e49713e19f0e12ccce963d0220569f10add1384df4bd2795ebaa3001b2ded432e76b449e85f3a2a7cb1ae269ab:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a0048304602210093e8570a423b92df72ca2971d2e2349493cc25879a35458bd41e2ca6394dcbbb022100c01c3aad37e29fe47a0857e33b2eb35f0faeeacf4f56f4197eae54a6c4feb2f6:922c64590222798bb761d5b6d8e72950

@@ -13,7 +13,7 @@ info:
     cwe-id: CWE-22
   metadata:
     max-request: 1
-  tags: qihang,lfi,disclosure
+  tags: qihang,lfi,disclosure,vuln
 
 http:
   - raw:
@@ -40,5 +40,4 @@ http:
       - type: status
         status:
           - 200
-
-# digest: 4b0a00483046022100aa0fbd9f5a847e38903648d9a20c2b02f671b1df7afad62aefcfe8610374e76c022100d3fb3a647c21e971fb7e2f85ae207fa8fb9474d58f21d150fce4c44f1c89e60e:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a004830460221009da4aaf80bd3521ec3d2b5ddb11457fd668410a20ac5ea30ac143c8ab81cce4a022100a4cf8450229a0e46f7124ab4264a22989801115d187924c5eab57c3caa9d6da7:922c64590222798bb761d5b6d8e72950

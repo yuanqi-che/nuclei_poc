@@ -12,7 +12,7 @@ info:
     vendor: landesk
     product: landesk_management_suite
     shodan-query: http.html:"LANDESK(R)"
-  tags: tech,landesk
+  tags: tech,landesk,discovery
 
 http:
   - method: GET
@@ -26,4 +26,4 @@ http:
           - "LANDesk(R)"
           - "Management Agent"
         condition: and
-# digest: 4a0a00473045022100d9dbbcc847d2c31a00a80374b55296e05d174957c5a686d13f89acb597f3e33b02205c9eb97229ea7d8e1c37d15408b3fccbe1abe2ee84bc344991ba7a8bc0b66110:922c64590222798bb761d5b6d8e72950
+# digest: 4b0a004830460221008e7f7a4559b72f5832c1625d0ae665e4a8971f8cf6edc6e9b385331ff6d6677b022100a91891a837995f511d59f90ad104364927d2ba15a0073f7c451cf31b98195e42:922c64590222798bb761d5b6d8e72950

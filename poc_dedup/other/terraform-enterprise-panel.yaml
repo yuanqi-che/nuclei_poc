@@ -22,7 +22,7 @@ info:
       - intitle:"Terraform Enterprise"
       - intitle:"terraform enterprise"
     fofa-query: title="terraform enterprise"
-  tags: panel,terraform,hashicorp
+  tags: panel,terraform,hashicorp,discovery
 
 http:
   - method: GET
@@ -41,4 +41,4 @@ http:
         group: 1
         regex:
           - '<span class="tag is-light is-lowercase">(.+)<\/span>'
-# digest: 490a00463044021f185a102888a787f5e77ba6f473f25498345e7e3ebab6d3a4961a557a0ecfae022100aa2ff51918bf31b95c5d62e5bb13f0e8f5ccbfe884565cbbb76c77668cae94c8:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022063bd8a39521ccdc4e581c59a5e572b98fc1b7fa0f50d692f35233c63e75ad534022100cfece2baf162a902c8d1907656fe71482d4309e42090462cd8b175fe6bda32f7:922c64590222798bb761d5b6d8e72950

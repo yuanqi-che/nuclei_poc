@@ -14,7 +14,7 @@ info:
     shodan-query: html:"VinChin"
     product: vinchin_backup_and_recovery
     vendor: vinchin
-  tags: panel,vinchin,login
+  tags: panel,vinchin,login,discovery
 
 http:
   - method: GET
@@ -33,4 +33,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a004730450221009235b1deea8a944cc1d128623872eadbc090ef6a3f686aaf65ce8503e0c56edd022057ff7323675488f3795ed93cdf67c20b9b07763bb27c36fdbec06a1cc685af70:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100e96a4b993d77d4a07ee3a3772a2b0b15af4a8256a615db811313cf684fccaca20220760efdb7a4a492f465f0a1bad928f4e5fb756dfeaf01134dd029cc147ec02e4e:922c64590222798bb761d5b6d8e72950

@@ -18,7 +18,7 @@ info:
       - http.title:"hp service manager"
     fofa-query: title="hp service manager"
     google-query: intitle:"hp service manager"
-  tags: panel,hp,service
+  tags: panel,hp,service,discovery
 
 http:
   - method: GET
@@ -35,4 +35,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 490a004630440220601f5066623e0593fb55544283f01c4ccc4fa076619122be4920fc3793d9562102207077cdc6d5485ef43afcb1e0bc1b6a535eecaffaa68c1228d08114313dfcd6ca:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022061e489efb4f830ec7b36fa131dbb2132e84396196f1b8088d6eb0223005eb681022100e058f6b46b54b5e57bdb4ed6dbd283f332e28aea8e95c0a026305c2415130fde:922c64590222798bb761d5b6d8e72950

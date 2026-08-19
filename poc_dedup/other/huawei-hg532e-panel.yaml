@@ -11,10 +11,13 @@ info:
   classification:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N
     cwe-id: CWE-200
+    cpe: cpe:2.3:h:huawei:hg532e:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
     shodan-query: http.html:"HG532e"
-  tags: huawei,panel
+    product: hg532e
+    vendor: huawei
+  tags: huawei,panel,discovery
 
 http:
   - method: GET
@@ -31,4 +34,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a0047304502202c9c6339cb212b51e39d3ab26a205654677e7dc8b9c25035709af408af866656022100d9f2f1363242dad3be89d8939346482d6648083aff88dec0a919de06a5af682a:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a0047304502205c4d2dbde898cf135f4d5073232e46e055509de00f338498390774e4ffb7b87d02210090460d1bb3d97f31e8289d39f27c3a0c86fe08b65babcf0ef696db81566c5c67:922c64590222798bb761d5b6d8e72950

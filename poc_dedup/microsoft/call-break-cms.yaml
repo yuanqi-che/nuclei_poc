@@ -10,7 +10,7 @@ info:
     cwe-id: CWE-200
   metadata:
     max-request: 1
-  tags: panel
+  tags: panel,discovery
 
 http:
   - method: GET
@@ -22,4 +22,4 @@ http:
         words:
           - '<title>Call Break CMS</title>'
         condition: and
-# digest: 480a00453043021f34c8e899d9e93e24456d62c1378b164bf525bd836aa5862222cc58841dcc5402207f56cc0a6dd5cdf40ed31c5e90807dc04f8bffc279222d4a4aeef3c111de7763:922c64590222798bb761d5b6d8e72950
+# digest: 490a0046304402201fdfdacbdc0e613b37e003d8dd9a8d05436aef9486d95cea16ff778a3b5faae4022048106923fd3f24c44f400e822766f28ccce361d07af333d94b03f52c6beb9031:922c64590222798bb761d5b6d8e72950

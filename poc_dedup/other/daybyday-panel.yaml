@@ -11,10 +11,14 @@ info:
     cpe: cpe:2.3:a:daybydaycrm:daybyday:*:*:*:*:*:*:*:*
   metadata:
     max-request: 1
-    product: daybyday
-    shodan-query: http.title:"Daybyday"
     vendor: daybydaycrm
-  tags: panel,daybyday,daybydaycrm
+    product: daybyday
+    shodan-query:
+      - http.title:"Daybyday"
+      - http.title:"daybyday"
+    fofa-query: title="daybyday"
+    google-query: intitle:"daybyday"
+  tags: panel,daybyday,daybydaycrm,discovery
 
 http:
   - method: GET
@@ -31,4 +35,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 4a0a0047304502203cbf712245b4825ddf753f674d56f792f859e83d5fb72d37eec7a702d7b203a1022100e436ec52240192c77e0aeecdf44cd857b2fc978d35b8b24bc2d272f64530d933:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100eb53ac8d245a4736c2705f16d8842feab74927d2b1417c553a2420c2f277d93b0220050c1aed45b44fc1670853f40c3749e2543e7b6856f431c86dc3c935e61c25ce:922c64590222798bb761d5b6d8e72950

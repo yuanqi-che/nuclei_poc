@@ -9,9 +9,9 @@ info:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
     cvss-score: 7.5
     cwe-id: CWE-22
-  tags: lfi,messaging,symantec
   metadata:
     max-request: 1
+  tags: lfi,messaging,symantec,vuln
 
 http:
   - method: GET
@@ -27,5 +27,4 @@ http:
       - type: status
         status:
           - 200
-
-# Enhanced by mp on 2022/08/04
+# digest: 4b0a00483046022100b359b9beba1c9eec215d53e25cded73bba3204eca03607064401e82354c3118b022100ca0b12f4b11f9405b09eeb219f8641d88f48d8b5cd32fd77f5437972d2a1a1ff:922c64590222798bb761d5b6d8e72950

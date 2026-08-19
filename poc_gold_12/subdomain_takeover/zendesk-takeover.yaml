@@ -11,7 +11,7 @@ info:
     - https://hackerone.com/reports/759454
   metadata:
     max-request: 1
-  tags: takeover,zendesk,hackerone
+  tags: takeover,zendesk,hackerone,vuln
 
 http:
   - method: GET
@@ -26,12 +26,13 @@ http:
 
       - type: word
         words:
-          - "this help center no longer exists"
-          - "Help Center Closed"
+          - "this help centre no longer exists"
+          - "Help Centre Closed"
+        case-insensitive: true
         condition: or
 
     extractors:
       - type: dsl
         dsl:
           - cname
-# digest: 490a0046304402206d9420b7cd81ee2181052c35398327050fd8834af6fe245b116a08eb4437b48802202c89cd8b2f61fd56f5fd342d628f6856df3c15e503572bf5aec338f3a2d46b10:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100b0abf024d887fcf45f6260b6b61e362d757306d90acebf1e9e8e347bdb45f8990220265b82d8c7757ee930ced3f2259d17d017245f9617a3eefbcaea622ba69117f1:922c64590222798bb761d5b6d8e72950

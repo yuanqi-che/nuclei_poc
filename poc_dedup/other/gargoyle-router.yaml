@@ -10,11 +10,14 @@ info:
   classification:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N
     cwe-id: CWE-200
+    cpe: cpe:2.3:a:gargoyle-router:gargoyle:*:*:*:*:*:*:*:*
   metadata:
+    verified: true
     max-request: 1
     shodan-query: title:"Gargoyle Router Management Utility"
-    verified: true
-  tags: panel,iot,gargoyle,router,edb
+    product: gargoyle
+    vendor: gargoyle-router
+  tags: panel,iot,gargoyle,router,edb,discovery
 
 http:
   - method: GET
@@ -35,4 +38,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 490a0046304402202f4ee72813356b3e8f2b38ece1e4004d4cf208d348299f77e1bf648540a199750220135b5603f5d3c11dd97d69a938aa55999f2e6bc4b441cda6932333f0aa7c5e0d:922c64590222798bb761d5b6d8e72950
+# digest: 4a0a00473045022100b74c34ce5ddf79274066f6e9dc44ee8e77352ad1310ad6a93dc22df0706df382022035b588202f54518235f091b9bbfe69bb70afd0835b96dcff89fa517e4142812e:922c64590222798bb761d5b6d8e72950
