@@ -1,14 +1,17 @@
 id: caldav
 info:
-  name: Zarafa CalDav Gateway
+  name: TwistedWeb httpd
   author: nmap,cn-kali-team
   tags: detect,tech,caldav,service
   severity: info
   metadata:
-    product: zarafa
+    info: Calendar and Contacts Server $1; iCalServer $2; Twisted $3
+    operating_system: Mac OS X
+    product: twistedweb
     rarity: 1
-    vendor: zarafa
+    vendor: twistedmatrix
     verified: true
+    version: $4
 tcp:
 - name: get-request
   inputs:
@@ -20,4 +23,4 @@ tcp:
   - name: caldav
     type: regex
     regex:
-    - '^HTTP/1\.1 401 Unauthorized\r\n.*WWW-Authenticate: Basic realm=\"Zarafa CalDav Gateway\"\r\nContent-Length: 0\r\nServer: Zarafa\r\n'
+    - '(?i)^HTTP/1\.1 \d\d\d (?:[^\r\n]*\r\n(?!\r\n))*?Server: CalendarServer/([\w._-]+)\(iCalServerv([\w._-]+)\) Twisted/([\w._-]+) TwistedWeb/([\w._-]+)\r\n(?:[^\r\n]+\r\n)*?DAV: 1'

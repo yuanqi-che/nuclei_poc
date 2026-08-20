@@ -1,15 +1,14 @@
 id: irc
 info:
-  name: WebMaster ConferenceRoom ircd
+  name: UnrealIRCd
   author: nmap,cn-kali-team
   tags: detect,tech,irc,service
   severity: info
   metadata:
-    product: conferenceroom
+    product: unrealircd
     rarity: 1
-    vendor: webmaster
+    vendor: unrealircd
     verified: true
-    version: $1
 tcp:
 - name: get-request
   inputs:
@@ -21,4 +20,4 @@ tcp:
   - name: irc
     type: regex
     regex:
-    - '^HTTP/1\.0 400 Wrong Port\r\nServer: ConferenceRoom/IRC (\d[\w._-]+)\r\n'
+    - '^ERROR :Closing Link: \[[^]]*\] \(HTTP command from IRC connection \(ATTACK\?\)\)\r\n'

@@ -1,17 +1,18 @@
 id: sip
 info:
-  name: BT Home Hub $1 SIP
+  name: Zoiper VoIP software
   author: nmap,cn-kali-team
   tags: detect,tech,sip,service
   severity: info
   metadata:
-    device_type: VoIP adapter
     fallback:
     - get-request
     - httpoptions
-    info: 'serial: $3'
+    product: zoiper
     rarity: 5
-    version: $2
+    vendor: securax
+    verified: true
+    version: $1
 tcp:
 - name: sipoptions
   inputs:
@@ -23,4 +24,4 @@ tcp:
   - name: sip
     type: regex
     regex:
-    - '(?i)^SIP/2\.0 500 Server Internal Error\r\n(?:[^\r\n]+\r\n)*?User-Agent: BT Home Hub ([\w._-]+) Build ([\w._-]+)\r\nX-Serialnumber: (\w+)\r\n'
+    - '(?i)^SIP/2\.0 200 OK\r\n(?:[^\r\n]+\r\n)*?User-Agent: Zoiper (rev\.\d+)\r\n'

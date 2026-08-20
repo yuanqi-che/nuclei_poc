@@ -9,7 +9,7 @@ info:
     - https://github.com/strapi/strapi
   metadata:
     max-request: 1
-  tags: tech,strapi,cms,discovery
+  tags: tech,strapi,cms
 
 http:
   - method: GET

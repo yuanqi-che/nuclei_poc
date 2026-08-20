@@ -16,4 +16,4 @@ tcp:
   - name: code42-messaging
     type: regex
     regex:
-    - (?i)^\x80c\0\0\x00A-18782\|com\.code42\.messaging\.security\.SecurityProviderReadyMessage\xb6\xa2\0\0\0\"\x01\0................................$
+    - (?i)^\x80c\x00\x00\x00A-18782\|com\.code42\.messaging\.security\.SecurityProviderReadyMessage\xb6\xa2\x00\x00\x00\"\x01\x00................................$

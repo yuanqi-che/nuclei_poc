@@ -1,12 +1,13 @@
 id: gopher
 info:
-  name: Internet Gopher Server
+  name: Gophernicus
   author: nmap,cn-kali-team
   tags: detect,tech,gopher,service
   severity: info
   metadata:
-    info: Gopher+ protocol; GopherWeb $1
+    operating_system: Linux
     rarity: 1
+    version: $1
 tcp:
 - name: get-request
   inputs:
@@ -18,4 +19,4 @@ tcp:
   - name: gopher
     type: regex
     regex:
-    - '^HTTP/1\.0 200 Ok\r\nMIME-Version: 1\.0\r\nServer: GopherWEB/(\d[-.\w]+)\r\n'
+    - '^Error: File or directory not found!\r\n______________________________________________________________________\r\n              Gophered by Gophernicus/([\w._-]+) on archlinux/rolling '

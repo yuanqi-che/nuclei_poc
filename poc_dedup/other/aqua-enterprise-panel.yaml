@@ -12,11 +12,11 @@ info:
     cvss-metrics: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N
     cwe-id: CWE-200
   metadata:
-    verified: true
+    google-query: intitle:"Aqua Cloud Native Security Platform"
     max-request: 1
     shodan-query: http.title:"Aqua Enterprise" || http.title:"Aqua Cloud Native Security Platform"
-    google-query: intitle:"Aqua Cloud Native Security Platform"
-  tags: panel,aqua,aquasec,discovery
+    verified: true
+  tags: panel,aqua,aquasec
 
 http:
   - method: GET
@@ -35,4 +35,4 @@ http:
       - type: status
         status:
           - 200
-# digest: 490a0046304402200a224259529ac7baa0ab94fe9815b588fd3ae2835d40aec3f5bb48b2b76fd6a702205fa546f7e6fb53646f75e39c7d6d9d080dc8b9b60e2d8297b03905fb77995896:922c64590222798bb761d5b6d8e72950
+# digest: 490a004630440220593d2e3c0053ffb4805eb449e8128d62c48270b1f22b228bd3b55f66c19b5b3c0220671474cb61608750a9c4182d05be825663967cea331656a7048979a5a99a61c5:922c64590222798bb761d5b6d8e72950

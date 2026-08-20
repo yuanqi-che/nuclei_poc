@@ -21,4 +21,4 @@ tcp:
   - name: nbd
     type: regex
     regex:
-    - ^NBDMAGICIHAVEOPT\0\0
+    - ^NBDMAGICIHAVEOPT\x00\x00
